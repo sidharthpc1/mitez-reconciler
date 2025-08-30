@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: mitez
+Version: 0.1.0
+Summary: A lightweight library for merging and reconciling data from multiple CSV sources.
+Author: Your Name
+Author-email: Your Name <your.email@example.com>
+License: MIT
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=1.1.0
+Dynamic: author
+Dynamic: requires-python
+
+# Mitez
+
+Mitez is a lightweight Python library designed to merge and reconcile data from multiple CSV sources, handling inconsistent column names, filling missing data, and identifying potentially conflicting records.
+
+---
+
+## Features
+
+- Load multiple CSV files and align differing column names
+- Merge datasets based on similarity threshold on a key column
+- Fill missing data intelligently
+- Separate records that are similar but not identical (not merged)
+- Provide confidence scores on merged records
+
+---
+
+## Installation
+
+```bash
+pip install mitez
